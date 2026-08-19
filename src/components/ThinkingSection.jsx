@@ -125,9 +125,9 @@ function ThinkingSection() {
           </p>
 
           <p className="text-base md:text-lg italic leading-relaxed text-slate-800 dark:text-slate-200">
-            “Outside of software, I enjoy playing cricket and writing poetry.
-            These interests keep me grounded and creative — a balance that
-            quietly reflects in every product I build.”
+            “Outside of software, I enjoy playing cricket . These interests keep
+            me grounded and creative — a balance that quietly reflects in every
+            product I build.”
           </p>
         </motion.div>
       </div>

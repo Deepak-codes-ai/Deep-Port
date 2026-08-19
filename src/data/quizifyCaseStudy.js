@@ -1,27 +1,35 @@
-const quizifyCaseStudy = {
-  title: "Quizify — Building a Clean & Reliable System",
+const aiIntelliNotesCaseStudy = {
+  title: "AI-IntelliNotes — Building a Smarter Study Assistant",
+
   sections: [
     {
       heading: "What I Wanted to Build",
+
       content:
-        "Quizify was built to create a simple and reliable online quiz experience where users can take category-based quizzes, get instant feedback, and receive certificates without friction.",
+        "AI-IntelliNotes was built to create a smart and simple study assistant where users can generate AI-powered notes, organize their learning content, and access useful study material from one place.",
     },
+
     {
       heading: "Product Focus",
+
       content:
-        "Unlike SkillForge, the goal here wasn’t experimentation but stability and clarity. I focused on making sure each part of the system did one thing well — authentication, quiz flow, scoring, and certification.",
+        "The main focus was to make studying faster and more personalized through AI. I focused on making each part of the system work smoothly — authentication, AI note generation, credit management, note organization, and user interaction.",
     },
+
     {
       heading: "Key Engineering Decisions",
+
       content:
-        "I kept the architecture straightforward using the MERN stack, ensured predictable data flow, and handled edge cases like score calculation, navigation, and user feedback carefully.",
+        "I used the MERN stack with the Gemini API to integrate AI-powered note generation. I implemented secure authentication, REST APIs, credit-based usage, payment integration, and structured data flow to keep the application reliable and scalable.",
     },
+
     {
       heading: "What This Project Taught Me",
+
       content:
-        "Quizify reinforced the importance of disciplined execution. Not every product needs complexity — sometimes reliability and clarity are the real challenges.",
+        "AI-IntelliNotes taught me how to integrate AI services into a real-world full-stack application. It strengthened my understanding of API integration, authentication, database management, payment workflows, and building practical AI features around real user needs.",
     },
   ],
 };
 
-export default quizifyCaseStudy;
+export default aiIntelliNotesCaseStudy;

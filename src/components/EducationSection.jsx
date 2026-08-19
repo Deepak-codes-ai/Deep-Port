@@ -9,7 +9,7 @@ function EducationSection() {
       title: "Masters of Computer Applications",
       institution: "Galgotias College of engineering and technology (GCET)",
       period: "2022 – Pursuing",
-      score: "CGPA: 00.00",
+      score: "CGPA: 7.95",
       logo: galg,
       highlight: true,
     },

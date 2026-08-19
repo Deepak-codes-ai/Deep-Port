@@ -158,13 +158,13 @@ function ContactSection() {
                 <Input
                   label="Name"
                   name="user_name"
-                  placeholder="Bruce Wayne"
+                  placeholder="Your Name"
                 />
                 <Input
                   label="Email"
                   name="user_email"
                   type="email"
-                  placeholder="bruce@waynecorp.com"
+                  placeholder="username@gmail.com"
                 />
               </div>
 

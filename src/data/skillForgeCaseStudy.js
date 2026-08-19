@@ -1,33 +1,37 @@
-const skillForgeCaseStudy = {
-  title: "SkillForge — Behind the Product",
+const virtualAiCaseStudy = {
+  title: "Virtual-AI Library — Behind the Product",
+
   sections: [
     {
       heading: "Problem I Wanted to Solve",
       content:
-        "Students often feel lost while planning their careers. There’s plenty of information available, but very little structure or personalization. I wanted to build something that helps users think clearly about their next steps.",
+        "Developers often spend a lot of time creating common UI components from scratch. I wanted to build a centralized library where users can discover, create, edit, and manage reusable components in one place.",
     },
+
     {
       heading: "Why I Built It This Way",
       content:
-        "I chose the MERN stack for flexibility and scalability, and integrated AI to generate personalized career roadmaps and resume insights. Instead of hardcoding paths, I wanted the system to adapt to each user.",
+        "I chose the MERN stack to build a flexible full-stack platform with secure authentication, role-based access, and dynamic component management. The system provides separate experiences for users and admins while keeping the architecture scalable.",
     },
+
     {
       heading: "Design & Engineering Decisions",
       content:
-        "I focused on clarity over complexity. The UI is intentionally simple so users don’t feel overwhelmed. On the backend, I kept APIs clean and modular so features could be extended without rewriting core logic.",
+        "I focused on making component discovery and management simple and intuitive. I implemented authentication, Admin and User dashboards, CRUD operations for components, and a blog system. APIs were structured into separate modules to keep the backend maintainable and easy to extend.",
     },
+
     {
       heading: "What I Learned",
       content:
-        "This project taught me that small decisions — like data flow or content structure — have a big impact on usability and user trust.",
+        "This project helped me understand how authentication, authorization, API design, database relationships, and frontend state management work together in a real-world MERN application. I also learned the importance of designing reusable and maintainable components.",
     },
+
     {
       heading: "What I’d Improve Next",
       content:
-        "I’d improve roadmap accuracy, add deeper analytics, and introduce feedback loops so the system learns from real user behavior over time.",
+        "I’d expand the component library, add advanced search and filtering, introduce component previews and customization options, and improve the admin analytics dashboard to better understand user activity and component usage.",
     },
   ],
 };
 
-
-export default skillForgeCaseStudy;
+export default virtualAiCaseStudy;
