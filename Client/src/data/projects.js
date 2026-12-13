@@ -14,9 +14,9 @@ export const projects = [
       "REST APIs",
       "CRUD Operations"
     ],
-    github: "https://github.com/Deepak-codes-ai/VUI-KIT/tree/main",
+    github: "https://github.com/Deepak-codes-ai/VUI-KIT-MERN",
 
-    demo: "https://vui-kit-client.onrender.com/",
+    demo: "https://vui-kit-mern-client.onrender.com/",
     image: Project2,
   },
 
